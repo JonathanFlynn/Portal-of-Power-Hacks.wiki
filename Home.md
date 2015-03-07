@@ -1,0 +1,3 @@
+Welcome to the Portal-of-Power-Hacks wiki!
+
+If you'd like to create a mifare token that the portal can read the first sector of (blocks 0-3), find a regular mifare tag and program sector0 with a Key A of 0x4B0B20107CCB (testing using trap team for tablet).  Obviously the game will try to read other sectors and fail, but tools like Portal of Power can use this to read the first 4 bytes of block0, which are the tag UID.
